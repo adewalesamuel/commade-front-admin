@@ -131,6 +131,7 @@ const put = async <T>(
         })
         .then(response => {
             if (!response.ok) {return reject(getErrorObject(response));}
+            Toaster.showSuccess("Modification effectuée avec success!");
             return response.json();
         })
         .then(result => resolve(result))
@@ -153,9 +154,10 @@ const erase = async <T>(
         })
         .then(response => {
             if (!response.ok) {
-                Toaster.showError("Une erreur est survnue");
+                Toaster.showError("Erreur l'ors de la suppréssion");
                 return reject(getErrorObject(response));
             }
+            Toaster.showSuccess("Suppression effectuée avec success!");
             return response.json();
         })
         .then(result => resolve(result))

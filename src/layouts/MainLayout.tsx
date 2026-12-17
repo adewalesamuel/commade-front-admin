@@ -3,7 +3,7 @@ import { Components } from "../components"
 import { useEffect, type PropsWithChildren } from "react"
 import { CONSTS } from "../constants"
 import { Utils } from "../utils"
-import { ToastContainer } from "react-toastify/unstyled"
+import { ToastContainer } from "react-toastify"
 
 export function MainLayout({children}: PropsWithChildren) {
     const navigation = useNavigate();
