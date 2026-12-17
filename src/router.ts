@@ -74,4 +74,11 @@ export const router = createBrowserRouter([
 			return { Component: module.LoginView}
 		},
 	},
+	{
+		path: '*',
+			lazy: async () => {
+			const module = await import('./modules/not-found/NotFoundView')
+			return { Component: module.NotFoundView}
+		},
+	},
 ])
